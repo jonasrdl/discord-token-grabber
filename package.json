@@ -1,0 +1,38 @@
+{
+  "name": "discord-token-grabber",
+  "version": "2.0.0",
+  "description": "Recover your own Discord tokens from the local LevelDB stores of Discord, Chrome, Edge, Brave, Opera, Vivaldi and friends. Zero dependencies, macOS/Windows/Linux.",
+  "type": "module",
+  "main": "src/index.js",
+  "exports": {
+    ".": "./src/index.js",
+    "./package.json": "./package.json"
+  },
+  "bin": {
+    "discord-token-grabber": "src/cli.js"
+  },
+  "files": [
+    "src",
+    "README.md",
+    "LICENSE"
+  ],
+  "engines": {
+    "node": ">=18"
+  },
+  "scripts": {
+    "start": "node src/cli.js",
+    "test": "node --test"
+  },
+  "keywords": [
+    "discord",
+    "token",
+    "grabber",
+    "leveldb",
+    "localstorage",
+    "electron",
+    "chromium",
+    "forensics"
+  ],
+  "license": "MIT",
+  "author": "jonasrdl"
+}
